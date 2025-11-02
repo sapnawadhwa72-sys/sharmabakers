@@ -16,6 +16,7 @@ const AboutPage = () => {
           <img
             src="https://images.pexels.com/photos/1109197/pexels-photo-1109197.jpeg?auto=compress&cs=tinysrgb&w=1920"
             alt="Baker frosting a cake"
+            loading="lazy"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 z-20 flex items-center">
@@ -41,6 +42,7 @@ const AboutPage = () => {
               <img
                 src="https://images.pexels.com/photos/1109197/pexels-photo-1109197.jpeg?auto=compress&cs=tinysrgb&w=1200"
                 alt="Sharma Bakers shop counter"
+                loading="lazy"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -142,6 +144,7 @@ const AboutPage = () => {
                 <img
                   src="https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=400"
                   alt="Head Baker"
+                  loading="lazy"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -159,6 +162,7 @@ const AboutPage = () => {
                 <img
                   src="https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=400"
                   alt="Cake Artist"
+                  loading="lazy"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -176,6 +180,7 @@ const AboutPage = () => {
                 <img
                   src="https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=400"
                   alt="Counter Team"
+                  loading="lazy"
                   className="w-full h-full object-cover"
                 />
               </div>

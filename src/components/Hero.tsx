@@ -15,6 +15,7 @@ const Hero = () => {
         <img
           src="https://images.pexels.com/photos/1070850/pexels-photo-1070850.jpeg?auto=compress&cs=tinysrgb&w=1920"
           alt="Fresh baked goods"
+          loading="lazy"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 z-20 flex items-center">

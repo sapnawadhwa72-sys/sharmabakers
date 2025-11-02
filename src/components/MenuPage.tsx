@@ -123,6 +123,7 @@ const MenuPage = () => {
           <img
             src="https://images.pexels.com/photos/1070850/pexels-photo-1070850.jpeg?auto=compress&cs=tinysrgb&w=1920"
             alt="Assorted cakes and pastries"
+            loading="lazy"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 z-20 flex items-center">
@@ -222,6 +223,7 @@ const MenuPage = () => {
                   <img
                     src={cake.image}
                     alt={cake.name}
+                    loading="lazy"
                     className="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500"
                   />
                 </div>
@@ -272,6 +274,7 @@ const MenuPage = () => {
                   <img
                     src={image}
                     alt={`Custom cake design ${index + 1}`}
+                    loading="lazy"
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -311,6 +314,7 @@ const MenuPage = () => {
                   <img
                     src={pastry.image}
                     alt={pastry.name}
+                    loading="lazy"
                     className="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500"
                   />
                 </div>
@@ -385,6 +389,7 @@ const MenuPage = () => {
                   <img
                     src={snack.image}
                     alt={snack.name}
+                    loading="lazy"
                     className="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500"
                   />
                 </div>
